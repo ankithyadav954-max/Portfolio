@@ -33,7 +33,7 @@ function Home() {
           </p>
 
           <h1>
-            Hi, I'm <span>Ankit</span>
+            Hi, I'm <span>Ankith</span>
           </h1>
 
           <h2>
@@ -88,7 +88,7 @@ function Home() {
             <p className="indent">
               name:{" "}
               <span className="green">
-                "Ankit"
+                "Ankith"
               </span>,
             </p>
 
@@ -240,7 +240,7 @@ function Navbar() {
         <Link to="/" className="logo">
 
           <span>&lt;</span>
-          Ankit
+          Ankith
           <span>/&gt;</span>
 
         </Link>
@@ -343,7 +343,7 @@ function Footer() {
 
           <Link to="/" className="footer-logo">
             <span>&lt;</span>
-            Ankit
+            Ankith
             <span>/&gt;</span>
           </Link>
 
@@ -403,7 +403,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <p>
-          © {new Date().getFullYear()} Ankit. All Rights Reserved.
+          © {new Date().getFullYear()} Ankith. All Rights Reserved.
         </p>
 
         <p>
